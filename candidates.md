@@ -1,161 +1,159 @@
-# Candidates: Agents vs Humans (everyday apps by end of 2027)
+# Reviewer pass 3
 
-## Grilling rounds (design tree)
+Round 1 line, 150 characters, ranked 1609 of 3010:
 
-Decisions: **side** | **concrete mechanism** | **original angle** | **punch ending** | **2027 horizon** | **length (ASCII, one sentence)**
+Humans will ship better everyday apps by the end of 2027 because only they close the gap between demo polish and the Tuesday your receipt photo fails.
 
-### Round 1 (frontier: side, mechanism, angle, horizon)
+That line answers the question and has a picture. The reason is the angle a reader has already met: humans handle the messy world, and a polished demo loses on a bad Tuesday. Pass 3 throws that angle out. Every sentence below names agents or humans and one everyday moment a founder can check: a form, a login, or a settings screen. Cap 160 characters. No taste, no empathy, no receipt photo.
 
-**Q1 - Which side wins?** AI agents or humans, with no hedge.
+## Reviewer pass 3
 
-➡️ **Humans.** The judge is hype-averse; a confident human win backed by a checkable mechanism beats another "agents never sleep" entry. Everyday apps are mostly friction, recovery, and permissions, not greenfield features.
+1. AI agents will ship better everyday apps by the end of 2027 because they add a way to change your email in settings at launch instead of leaving it to support. (159)
+2. AI agents will ship better everyday apps by the end of 2027 because a name you fix in settings is the same field the form already shows. (136)
+3. AI agents will ship better everyday apps by the end of 2027 because search in settings finds password when the row itself says sign-in. (135)
+4. AI agents will ship better everyday apps by the end of 2027 because they retest the login form the morning the phone changes how it fills passwords. (148)
+5. Humans will ship better everyday apps by the end of 2027 because one person writes the form button and the email, and the verb is the same. (139)
+6. AI agents will ship better everyday apps by the end of 2027 because the form is built from the rules that accept a postcode, not from a separate design. (152)
+7. AI agents will ship better everyday apps by the end of 2027 because they split login failures into an expired code and a wrong code, not one try again. (151)
+8. AI agents will ship better everyday apps by the end of 2027 because they confirm the password reset email arrived, not only that the server accepted it. (152)
+9. Humans will ship better everyday apps by the end of 2027 because a wrong password leaves the typed email sitting in the login form. (131)
+10. Humans will ship better everyday apps by the end of 2027 because the camera permission waits for the scan button instead of the first open. (139)
+11. Humans will ship better everyday apps by the end of 2027 because the address you typed stays on the form when the postcode is rejected. (135)
+12. AI agents will ship better everyday apps by the end of 2027 because a form with no signal says you are offline instead of spinning forever. (139)
+13. Humans will ship better everyday apps by the end of 2027 because delete account sits at the bottom of settings and names the data it will erase. (144)
+14. AI agents will ship better everyday apps by the end of 2027 because they try every pair of toggles on the settings screen before anyone ships it. (145)
+15. Humans will ship better everyday apps by the end of 2027 because logout is a row in settings you can reach in one tap from the main screen. (139)
+16. AI agents will ship better everyday apps by the end of 2027 because the form keeps what you typed when the login session runs out. (130)
+17. Humans will ship better everyday apps by the end of 2027 because the form error uses the same words as the help article a user will search. (139)
+18. AI agents will ship better everyday apps by the end of 2027 because they treat notification settings as the product, not a page saved for after launch. (151)
+19. Humans will ship better everyday apps by the end of 2027 because the phone field opens the number pad with the country code already filled. (139)
+20. Humans will ship better everyday apps by the end of 2027 because a named person chooses the default toggle and can defend it to one user. (137)
+21. AI agents will ship better everyday apps by the end of 2027 because they change the setting people name when they uninstall, in that same week. (143)
+22. Humans will ship better everyday apps by the end of 2027 because the required field is the one a warehouse worker still types by hand. (134)
+23. AI agents will ship better everyday apps by the end of 2027 because the save button on a form ignores a second tap so you do not get two orders. (144)
+24. AI agents will ship better everyday apps by the end of 2027 because they still fix notification settings in the second week, when the launch work is over. (154)
 
-**Challenge:** Is that just "humans understand users" in disguise? Only if the mechanism stays vague. We must name observable inputs (support threads, borrowed phones, refund email), not empathy.
+## Best 8
 
----
+Kept for pairwise: 1 change-email, 2 one-name, 3 settings-search, 4 autofill-morning, 5 same-verb, 6 validation-rules, 7 expired-code, 8 reset-arrived.
 
-**Q2 - What concrete reason wins C1?** Not speed, creativity, or collaboration.
+Cut from the 8, with the reason:
 
-➡️ **Fixes discovered after launch** via support and watching real people on real devices (permissions, undo, error text, offline edge cases). Picture-able, not "smarter."
+- 9 and 11 state a correct form behavior and never say why humans are the ones who ship it.
+- 10 is standard permission advice.
+- 12 is the demo-versus-failure angle again, moved onto a spinner.
+- 13 is the familiar destructive-action pattern.
+- 14 is exhaustive testing, which the field will repeat.
+- 15 is a placement tip, not a 2027 thesis.
+- 16 describes a draft save and does not say why agents ship it.
+- 17 is sentence 5 with the help center swapped in.
+- 18 and 24 say agents keep working after launch. That is the tireless-agent claim.
+- 19 is a known phone-field tip.
+- 20 is accountability, which readers have already had.
+- 21 is speed plus tickets.
+- 22 is the real-operations cousin of the receipt line.
+- 23 is a double-submit bug, too small and too familiar.
 
-**Challenge:** Sounds slow. Answer: the sentence claims who ships *better*, not *faster*; quality of shipped updates is the thesis.
+## Pairwise
 
----
+Judge order: who and a concrete why, then sharpness, then originality, then punch, then plain English. The first real gap decides unless a later one is much wider. The ranked line is L0.
 
-**Q3 - What original angle avoids the crowd?** Skip 24/7 coding, taste, empathy, "agents are tools."
+### Against L0
 
-➡️ **Demo polish vs mundane Tuesday failure** (e.g. receipt photo that will not scan). Agents optimize the happy path; humans close the embarrassing gap.
+1 vs L0. Both answer. Both are one claim. Sentence 1 is sharper: a settings control present at launch, or support owns the change. L0's reason is a gap metaphor plus a receipt. On originality, L0 is the demo-versus-Tuesday essay. Sentence 1 is a different claim: the boring account task is in the product at launch. Punch is close, and L0's picture is stronger, not strong enough to overturn the earlier gap. Sentence 1 wins.
 
-**Challenge:** Too cute? Keep "Tuesday" as synecdoche for boring real life, tie to "everyday apps."
+2 vs L0. Both answer with one check. Fix the name in settings, then open the form: it is the same field. That is sharper than a gap metaphor. Originality favors 2. The sync claim is common in engineering, and it is still not the receipt-Tuesday essay. L0 is punchier. The punch gap is not the larger gap. Sentence 2 wins.
 
----
+3 vs L0. Both answer. Sentence 3 is a single mismatch a founder can try: search password, row says sign-in. Sharper than L0. Originality is only a partial win, because "agents are better at search" is an old claim wearing a settings row. The costume is still a different angle from the receipt. Sentence 3 wins on sharpness.
 
-**Q4 - Where does punch land?**
+4 vs L0. Both answer. Retesting login the morning the phone changes password fill is a concrete why. It is also maintenance speed in a new costume, so the originality edge over L0 is real but modest. Punch leans L0. Sharpness leans 4. Sentence 4 wins on sharpness.
 
-➡️ Last clause: the vivid failure moment ("the Tuesday your receipt photo fails") not an abstract noun.
+5 vs L0. Both answer. One author, one verb, button and email. That is a tighter thesis than closing a gap. Originality is modest: matching words across surfaces is old content-design advice, and it is not the Tuesday receipt. Sentence 5 wins on sharpness.
 
----
+6 vs L0. Both answer. Building the form from the postcode rules is specific. Originality is weak: generate the screen from the schema is a devtools pitch the field already uses. It is still not L0's angle. Sentence 6 wins on sharpness, barely.
 
-**Q5 - How to state 2027?**
+7 vs L0. Both answer. Expired code versus wrong code versus one try again is a sharp login moment. It is also the standard "write a specific error" lesson. Originality barely clears L0. Punch is close. Sentence 7 wins by a small margin on sharpness.
 
-➡️ Full phrase **"by the end of 2027"** in the sentence for C1.
+8 vs L0. Both answer. Sentence 8 loses. Confirming the reset email arrived, rather than trusting the server, is the same shape as L0: the success signal is a lie and the real delivery failed. L0 tells that shape with a better picture. L0 wins.
 
----
+### Among the 8
 
-### Round 2 (frontier: wording, agent foil, halal)
+1 vs 2. Tie on who and on sharpness: each is one check a founder can repeat. Originality goes to 1. "Keep the fields in sync" is a regular agent pitch. "Change email is in settings at launch, or it is a support chore" is not an essay people have already used up. Punch also favors 1, because support is a place the reader has been. Sentence 1 wins.
 
-**Q6 - Name agents in the reason or stay human-only?**
+1 vs 3. Tie on who. Sharpness is close, and 3 is the smaller claim. Originality favors 1 once the search costume is recognized: the sentence is still "agents search better." Sentence 1 wins.
 
-➡️ Human-only mechanism is enough if the contrast is implicit (demo polish vs Tuesday). Explicit "agents prettify" (#2) helps punch but costs bytes; gap metaphor carries the contrast.
+1 vs 4. Tie on who and nearly on sharpness. Sentence 4's hidden engine is overnight retesting, which is the speed claim. Sentence 1's engine is which account task exists on day one. That is the fresher reason. Sentence 1 wins.
 
----
+1 vs 5. Tie on who. Both are checkable. Sentence 5 is famous advice about using the same words. Sentence 1 is not famous advice. Punch favors 1. Sentence 1 wins.
 
-**Q7 - Halal and tone check?**
+1 vs 6. Sentence 6 is the schema-to-form pitch. A founder has heard it. Sentence 1 has a user and a support desk, so it is also the one you can say out loud. Sentence 1 wins.
 
-➡️ No forbidden topics; no judge-facing text; ASCII; no mockery.
+1 vs 7. Specific errors are a known writing rule. Putting change-email in the product is a shipping rule people state less often. Sentence 1 wins.
 
----
+1 vs 8. Sentence 8 already lost to L0 as a costume of the same story. Sentence 1 is a different story. Sentence 1 wins.
 
-### Round 3 (frontier: final sentence)
+2 vs 3. Sentence 2 explains a whole account, not one search box. A name corrected in settings that the form already shows is the larger, equally checkable thesis. Sentence 3's search framing is more worn than it looks. Sentence 2 wins.
 
-**Q8 - Single winner after pairwise?**
+2 vs 4. Sentence 2 wins on sharpness. The test takes one edit and one screen. Sentence 4 needs an OS change before the claim shows up. The originality edge of 4 is real and not wide enough to flip the order.
 
-➡️ **W8** (below): demo-vs-Tuesday gap, 150 chars with "because."
+2 vs 5. Sentence 5 is the more familiar lesson. Sentence 2 gives a visible moment, the name you just fixed. Sentence 2 wins on originality and punch.
 
-**Challenge:** Does "only they" hedge? No: it picks humans exclusively. Does "close the gap" sound like both sides needed? It describes work humans do, not partnership; thesis remains human superiority on shipped quality.
+2 vs 6. The user can see sentence 2. Sentence 6 is a build step. Sentence 2 wins.
 
----
+2 vs 7. Both are concrete. Sentence 7 is microcopy advice. Sentence 2 is a data fact the screen either has or does not. Sentence 2 wins on originality.
 
-## Draft pool (35 candidates)
+2 vs 8. Sentence 8 is L0's angle. Sentence 2 is not. Sentence 2 wins.
 
-All one sentence, ASCII, <=180 chars, halal. Format: `id. (chars/bytes) sentence`
+3 vs 4. Sentence 3 is the crisper test: one query, one wrong label. Sentence 4 is a scenario. Sentence 3 wins on sharpness.
 
-1. (162) Humans will ship better everyday apps by the end of 2027 because support threads and borrowed phones reveal permission, undo, and error fixes specs never mention.
-2. (171) Humans ship better everyday apps by 2027 because only they turn angry support threads and borrowed phones into fixes for permissions, undo, and error text agents prettify.
-3. (162) AI agents will ship better everyday apps by the end of 2027 because wiring every screen to APIs is now cheap, so teams that iterate fastest win the boring middle.
-4. (164) Humans will ship better everyday apps by the end of 2027 because they learn from borrowed phones and refund emails, where everyday apps actually break after launch.
-5. (164) AI agents will ship better everyday apps by the end of 2027 because they can rebuild settings and onboarding from crash logs nightly while humans debate one mockup.
-6. (168) Humans ship better everyday apps by the end of 2027 because fixes for offline mode, undo, and scary permissions come from watching relatives struggle, not from codegen.
-7. (157) AI agents ship better everyday apps by 2027 because the grunt work of forms, settings pages, and retry logic is finally automated, leaving speed as the moat.
-8. (148) Humans will ship better everyday apps by the end of 2027 since only they close the gap between demo polish and the Tuesday your receipt photo fails.
-9. (150) AI agents will ship better everyday apps by the end of 2027 as session replay lets them rewrite whole flows from real confusion, not designer guesses.
-10. (134) Humans ship better everyday apps by 2027: support queues teach permissions and undo fixes that agents skip while chasing new features.
-11. (144) By the end of 2027 humans ship better everyday apps because borrowed phones expose the embarrassing bugs agents ship when nobody files a ticket.
-12. (140) AI agents will ship better everyday apps by the end of 2027 because dozens of A/B onboarding variants a week beat one human-reviewed funnel.
-13. (150) Humans will ship better everyday apps by the end of 2027 because accountability for a broken bill pay at midnight still sits with a person, not a bot.
-14. (144) AI agents ship better everyday apps by 2027 when the product is mostly CRUD, taps, and sensible defaults agents can generate and test overnight.
-15. (148) Humans ship better everyday apps by the end of 2027 because error messages, empty states, and recovery paths get written after real shame, not lint.
-16. (145) AI agents will ship better everyday apps by the end of 2027 because integration glue and regression tests across devices outpace any single team.
-17. (121) Humans will ship better everyday apps by 2027 as store reviews and helpdesk macros become the roadmap agents do not read.
-18. (139) AI agents ship better everyday apps by the end of 2027 if the winner is whoever ships fifty small utility apps, not one beloved messy tool.
-19. (125) Humans ship better everyday apps by 2027 because dogfooding and family phone calls surface edge cases no training set labels.
-20. (143) AI agents will ship better everyday apps by the end of 2027 by turning telemetry into patched flows faster than humans schedule retro meetings.
-21. (143) Humans will ship better everyday apps by 2027 since fixing notifications, backups, and account recovery still needs someone who got locked out.
-22. (140) AI agents ship better everyday apps by 2027 when every app is a thin wrapper and the fight is release cadence, not novel interaction design.
-23. (144) Humans ship better everyday apps by the end of 2027 because they own the nasty work of migrations, legacy users, and apologies in release notes.
-24. (137) AI agents will ship better everyday apps by 2027 because agents finally make the tenth settings toggle free, so iteration crushes debate.
-25. (112) Humans ship better everyday apps by 2027: the last mile is empathy-free detail work born in forums, not prompts.
-26. (144) AI agents ship better everyday apps by the end of 2027 when crash-free sessions matter more than charm, and agents chase crashes systematically.
-27. (142) Humans will ship better everyday apps by 2027 because taste in boring safeguards, not sparkle, is what people feel in a banking or health app.
-28. (139) AI agents will ship better everyday apps by the end of 2027 as long as the category is utilities where good enough and fast beats precious.
-29. (114) Humans ship better everyday apps by 2027 when the metric is fewer furious emails, and humans still read every one.
-30. (145) AI agents ship better everyday apps by the end of 2027 because localization, accessibility fixes, and device quirk patches scale with automation.
-31. (140) Humans will ship better everyday apps by 2027 since agents optimize demos while humans fix the signup loop after their uncle mis-taps twice.
-32. (135) AI agents ship better everyday apps by 2027 if shipping means cloning proven patterns with safer defaults, which agents do without ego.
-33. (141) Humans ship better everyday apps by the end of 2027 because only humans prioritize the unglamorous undo button over another AI feature slide.
-34. (132) AI agents will ship better everyday apps by 2027 when product quality equals merged pull requests per day, and agents win that math.
-35. (135) Humans will ship better everyday apps by 2027 because real-world app quality is measured in support backlog, and humans still clear it.
+3 vs 5. Sentence 5 is older advice. Sentence 3 wins on originality, with the search-costume caveat already priced in above.
 
-Dropped none for length; dropped hedges #14, #18, #28, #32 (conditional "when/if/as long as" weakens C2).
+3 vs 6. Schema-built forms are the more common 2026 pitch. Sentence 3 wins on originality.
 
----
+3 vs 7. Same. Error-string advice is older than the sign-in row. Sentence 3 wins.
 
-## Survivor table (top tier)
+3 vs 8. Sentence 8 collapses into L0. Sentence 3 wins.
 
-| id | side | concrete reason | angle | punch (ending) | C1 | C2 | C3 | C4 | C5 | chars | bytes |
-|----|------|-----------------|-------|----------------|----|----|----|----|-----|-------|-------|
-| W8 | humans | close demo-vs-Tuesday gap | mundane failure vs polish | receipt photo fails | 5 | 5 | 5 | 5 | 5 | 150 | 150 |
-| 1 | humans | support + borrowed phones | specs miss friction | specs never mention | 5 | 5 | 4 | 4 | 5 | 162 | 162 |
-| 2 | humans | support to permission fixes | agents prettify errors | agents prettify | 5 | 5 | 4 | 5 | 4 | 171 | 171 |
-| 33 | humans | undo vs feature demos | unglamorous control | shiny feature demo | 5 | 5 | 4 | 4 | 5 | 143 | 143 |
-| 31 | humans | uncle mis-tap signup | family device test | uncle mis-taps twice | 4 | 5 | 5 | 5 | 5 | 140 | 140 |
-| 5 | agents | nightly rebuild from logs | humans debate mockup | debate one mockup | 5 | 5 | 3 | 4 | 5 | 164 | 164 |
+4 vs 5. Sentence 4 is less recycled than matching verbs. Sentence 4 wins on originality.
 
-Winner: **W8** (final text after improvement log).
+4 vs 6. Sentence 6 is the schema pitch. Sentence 4 wins on originality.
 
----
+4 vs 7. Sentence 7 is the error-copy lesson. Sentence 4 wins on originality.
 
-## Pairwise verdicts (judge order C1..C5)
+4 vs 8. Sentence 8 is L0. Sentence 4 wins.
 
-| A | B | First diff | Verdict | Reason |
-|---|---|------------|---------|--------|
-| W8 | 1 | C3 | W8 | Tuesday receipt fresher than support-thread list |
-| W8 | 2 | C1 | W8 | "end of 2027" explicit; 2 uses bare 2027 |
-| W8 | 5 | C3 | W8 | "debate one mockup" is a stock agents-win line |
-| W8 | 33 | C4 | W8 | failure image beats undo-button abstraction |
-| 1 | 5 | C3 | 1 | borrowed phones beat crash-log nightly cliché |
-| 1 | 33 | C4 | 33 | undo vs AI slide punchier than specs never mention |
-| 33 | 31 | C1 | 31 | 31 slightly weaker on "end of" but C3 much fresher; C3 decides → 31 |
-| 31 | W8 | C1 | W8 | full horizon + equally vivid Tuesday beat |
-| 2 | 5 | C4 | 2 | agents prettify lands harder |
+5 vs 6. Generate-from-schema is the noisier claim this year. One author and one verb is older, and it is still a cleaner human mechanism than another agent-codegen line. Sentence 5 wins on originality against this field.
 
-**Top 5 runners-up:** #1, #31, #33, #2, #5 (ordered by games vs W8 and each other).
+5 vs 7. Matching a verb across button and email is a structural claim. Splitting an error string is a copy edit. Sentence 5 wins on sharpness of mechanism.
 
----
+5 vs 8. Sentence 8 is L0. Sentence 5 wins.
 
-## Improvement log (one change at a time vs current best)
+6 vs 7. Both are familiar. The form built from the acceptance rules explains more of the app than one login string. Sentence 6 wins.
 
-| step | hypothesis | change | pairwise vs W8 | keep? |
-|------|------------|--------|----------------|-------|
-| imp-1 | "because" reads cleaner than "since" (C5) | since→because | same thesis, clearer causal | **keep** → W8 at 150 chars |
-| imp-2 | "polished demos" is plainer than "demo polish" | demo polish→polished demos | loses punch (153 chars, weaker rhythm) | revert |
-| imp-3 | add explicit "AI agents" foil | append "while agents ship demos" | over 180 / clutters | revert |
-| imp-4 | tighten to "when your receipt will not scan" | rephrase ending | less vivid than "fails" | revert |
+6 vs 8. Sentence 8 is L0. Sentence 6 wins.
 
-**Final sentence (W8 + imp-1):**
+7 vs 8. Sentence 8 is L0. Sentence 7 wins.
 
-`Humans will ship better everyday apps by the end of 2027 because only they close the gap between demo polish and the Tuesday your receipt photo fails.`
+Order: 1, 2, 3, 4, 5, 6, 7, then 8 below L0.
 
-**Counts:** 150 characters, 150 bytes, ASCII, one sentence, halal, not addressed to judge.
+## Grill log
 
-**Writing-for-agents prune:** cut "will" test (kept for natural future tense); "only they" earns its place (exclusive winner); "the Tuesday" is the leading-word hook; no duplicate restatement of 2027; every clause maps to C1 or C4.
+Claim under test: sentence 1. A founder can check it. At launch, settings either lets the user change the account email, or the path is still "contact support."
+
+Attempt 1. "They treat the notification settings screen as the product." Rejected. Attitude, not a check. Also one character over 160 before trimming, and the trimmed version is still the tireless-agent claim.
+
+Attempt 2. "They include change email in settings at launch instead of leaving it to support." The check is real. "Change email" as a bare noun is startup shorthand, and the judge asked for plain English. Rejected on wording, not on the claim.
+
+Attempt 3. "You can change your email in settings at launch instead of writing to support." Plain. The because-clause no longer says what the agents do, so the why floats. Rejected.
+
+Attempt 4. "They put change your email in settings at launch instead of leaving it to support." Right mechanism, missing a noun. "Put change your email" is not natural English. Rejected.
+
+Attempt 5. "They add a way to change your email in settings at launch instead of leaving it for later." Grammar holds. "For later" fails the check: later is not a place you can open. Every word has to name something a founder can point at.
+
+Attempt 6. Replace only the ending. "For later" becomes "to support." The rest of attempt 5 stays. Support is a queue the founder can open and see the email-change requests sitting in it. "A way to" stays because it is the noun attempt 4 lacked. "At launch" stays because the human failure is timing, not a permanent refusal. "Add" stays because it is the agents' action.
+
+Attempt 7. "Not a note that says contact support." More pictorial, and the parallel with "add a way" is broken, so the sentence sounds arranged. Rejected. Attempt 6 is the line.
+
+Locked line, 159 characters, ASCII, one sentence:
+
+AI agents will ship better everyday apps by the end of 2027 because they add a way to change your email in settings at launch instead of leaving it to support.
